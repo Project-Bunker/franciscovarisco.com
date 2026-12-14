@@ -3,6 +3,7 @@ title: 'Two AI models told me to start over. A third helped me finish.'
 description: 'What a Brisbane brunch, three AI models and a baby’s pram taught me about getting a second opinion from AI.'
 pubDate: 2026-12-14
 image: '/cards/ai-brunch.jpg'
+lifeImage: '/cards/ai-brunch-square.jpg'
 draft: false
 ---
 
