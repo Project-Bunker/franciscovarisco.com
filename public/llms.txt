@@ -11,6 +11,7 @@ Francisco (also known as Xico) writes about AI systems, agents, and the infrastr
 
 ## Writing
 
+- [Two AI models told me to start over. A third helped me finish.](https://franciscovarisco.com/blog/two-ai-models-told-me-to-start-over/): what a Brisbane brunch and a pram revealed about getting a second opinion from AI
 - [Humans came second](https://franciscovarisco.com/blog/humans-came-second/): what running a first voice eval taught him about synthetic speech, human judgement, and the data models still need
 - [Build the factory first](https://franciscovarisco.com/blog/build-the-factory-first/): what a coding lab at home actually gives you, and what it costs to set one up
 - [Don't code yourself a website](https://franciscovarisco.com/blog/how-i-built-this-website/): from empty repo to a live site in an afternoon, built by describing what he wanted
