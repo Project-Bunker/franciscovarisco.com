@@ -7,190 +7,148 @@ lifeImage: '/cards/ai-brunch-square.jpg'
 draft: false
 ---
 
-If a doctor recommended surgery, there’s a good chance I’d seek a second
-opinion.
+When a doctor recommends surgery, there’s a good chance you’ll want to get
+a second opinion. And if both doctors arrive at the same conclusion,
+you’ll probably feel considerably more comfortable going ahead with it.
 
-And if the second doctor came to the same conclusion, I’d probably feel
-considerably more comfortable going ahead with it.
+With AI, it’s no different for me. I regularly find myself asking one AI
+model for a second opinion on something I’ve been working on with another.
+Sometimes I’m looking for reassurance that I’m heading in the right
+direction. Other times I’m genuinely curious to see whether someone else
+might pick up on something I’ve overlooked.
 
-But I’d also expect that second doctor to examine me, look at my results
-and arrive at their own conclusion.
+More recently, however, I found myself in a slightly unusual situation.
+Two AI models I’d been working with had arrived at pretty much the same
+conclusion, and I happened to disagree with both of them. So I decided to
+seek a third opinion.
 
-Which got me thinking about something I do almost every day.
-
-I ask AI for a second opinion.
-
-And recently, while working on a task about organising brunch in Brisbane,
-I went looking for a third.
-
-I wasn’t expecting to have a conversation about a baby’s pram.
-
-Part of my work involves a project for an AI lab, and I needed to create a
-sample task to validate whether the project was feasible.
-
-The task was to organise a brunch for a large group of friends. Finding
-a café was part of it.
-
-I’d been working with OpenAI’s Astra and Anthropic’s Claude Fable for
-pretty much the entire process. Both had been incredibly useful.
-
-After several rounds of improvements, however, they reached roughly the
-same conclusion. We’d probably exhausted what we could do with this
-particular task, and I’d be better off starting from scratch.
-
-I disagreed.
-
-From my experience designing these types of tasks, I could still see
-several things worth improving.
-
-So I decided to give Google’s Gemini 4 Neon a go.
+What I certainly wasn’t expecting was for that third opinion to involve a
+baby’s pram and a café in Brisbane.
 
 ## The thing about the pram
 
-I asked Neon to look at the task with a fresh pair of eyes, and it came
-back with several interesting suggestions that neither of the other models
-had raised.
+As part of a project for an AI lab, I needed to design a sample task to
+see whether the project was feasible. The idea was to organise brunch for
+a large group of friends in Brisbane, which meant finding a café that
+would suit everyone.
 
-One of my friends had recently had a baby. Neon picked up on that and
-suggested checking with the cafés whether they had enough space to
-accommodate a pram.
+I’d been working with OpenAI’s Astra and Anthropic’s Claude Fable pretty
+much the entire time. Both had been incredibly useful, but after several
+rounds of improvements, they reckoned I’d taken this particular task about
+as far as I could. I’d be better off starting from scratch.
 
-A relatively small detail. But a very human one.
+Having designed a few of these tasks before, I could still see several
+things worth improving. So I asked Google’s Gemini 4 Neon to have a look
+with a fresh pair of eyes. One of my friends had recently had a baby, and
+Neon suggested checking with the cafés whether they had enough room for a
+pram.
 
-And from a task design perspective, particularly interesting.
+It’s a relatively small detail, but it changes what you can learn from the
+task. If I ask an AI to find me a café with enough room for a pram, I’m
+testing whether it can follow an instruction. If all I tell it is that one
+of my friends has recently had a baby, I get to see whether it thinks to
+ask about the pram in the first place.
 
-There’s a considerable difference between explicitly asking an AI to find
-a café with enough room for a pram and mentioning that one of your friends
-has recently had a baby, then seeing whether the AI makes that connection
-itself.
-
-The first tests whether it can follow an instruction.
-
-The second tests whether it can anticipate something you might reasonably
-need without being explicitly told.
-
-That was one of several suggestions Neon made, and I ended up finishing
-the task working exclusively with it.
-
-Now, there’s a fairly obvious question here.
-
-Was I just going to keep asking until someone agreed with me?
-
-I already thought the task was worth keeping. What I hadn’t thought of
-was the pram.
+Neon made several other suggestions, and I ended up working exclusively
+with it to finish the task. You could reasonably ask whether
+I’d simply kept going until I got the answer I wanted. But I already
+thought the task was worth keeping. What I hadn’t thought of was the pram.
 
 ## Are the models becoming too similar?
 
-I’ve had a suspicion for a while that some of the leading AI models are
-becoming increasingly similar in the way they approach problems.
-
-Despite switching between them, I sometimes find myself getting remarkably
-similar suggestions, assumptions and conclusions.
-
-My initial theory was that some of this might come down to how they were
-trained.
+I’ve noticed that even when I switch between models, I often get
+remarkably similar suggestions. What interests me more is how often they
+seem to make the same assumptions along the way. I started wondering how
+much of that might come down to the way they were trained.
 
 There’s certainly some shared history between OpenAI and Anthropic. Before
 co-founding Anthropic, Dario Amodei was Vice President of Research at
-OpenAI and [helped develop GPT-2 and GPT-3](https://openai.com/index/organizational-update/).
+OpenAI and
+[helped develop GPT-2 and GPT-3](https://openai.com/index/organizational-update/).
+That tells me very little, though, about how much of the same material
+Astra and Fable might have seen during training.
 
-Google, meanwhile, has access to an interesting combination of training
-data. Its [Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/)
-describes a dataset that includes material from the public web, licensed
-content, synthetic data and data from Google’s own products and operations.
+Google’s
+[Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/)
+describes a mix of material from the public web, licensed content,
+synthetic data and data from Google’s own products and operations.
 [Gemini 4 Carbon](https://deepmind.google/models/model-cards/gemini-4-carbon/)
-is based on Argon, and [Neon](https://deepmind.google/models/model-cards/gemini-4-neon/)
-was adapted from Carbon.
+is based on Argon, and
+[Neon](https://deepmind.google/models/model-cards/gemini-4-neon/) was
+adapted from Carbon.
 
-Of course, [OpenAI](https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed)
+Of course,
+[OpenAI](https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed)
 and [Anthropic](https://www.anthropic.com/transparency) also use data
-beyond what’s publicly available on the internet.
-
-The reality is that none of these companies disclose enough about their
-training processes for me to confidently establish how similar or different
-their models really are under the hood.
-
-But while researching this, I came across something particularly interesting.
+beyond what’s publicly available on the internet. I couldn’t work out how
+much overlap there was from the information the three companies make
+public. I did, however, come across some research on what happens when the
+models get things wrong.
 
 ## Great models can make the same mistakes
 
-A [study published at ICML in 2025](https://proceedings.mlr.press/v267/kim25e.html)
-evaluated more than 350 large language models across different benchmarks
-and a résumé-screening task.
+When two models get a question wrong, how often do they give you the same
+wrong answer? A
+[study published at ICML in 2025](https://proceedings.mlr.press/v267/kim25e.html)
+looked at this across more than 350 large language models, using a range
+of benchmarks and a résumé-screening task.
 
-The researchers found that models frequently made the same mistakes.
+On one of the benchmarks, there were three incorrect answers to choose
+from. If two models had picked randomly from those three, you’d expect
+them to agree about 33% of the time. When both models got a question
+wrong, they actually chose the same answer around 60% of the time.
 
-On one of the benchmarks, when two models got a question wrong, they
-selected the same incorrect answer around 60% of the time. Randomly
-choosing between the three incorrect answers would have produced roughly
-33% agreement.
+What surprised me was that when larger, more accurate models got a
+question wrong, they were more likely to agree on the wrong answer. That
+held even when the models came from different companies and had different
+architectures.
 
-What I found particularly interesting was that larger, more accurate
-models tended to have more highly correlated errors, even when they came
-from different companies and used different architectures.
+That got me thinking about those two doctors again. If they both
+overlooked the same thing on a scan, I’d probably walk out of that second
+appointment feeling just as reassured as I would if they’d both got it
+right. How would I know the difference?
 
-That made me think about those two doctors again. If they’d both missed
-the same thing on my scan, I’d still walk out of that second appointment
-feeling reassured.
-
-The study looked at very different tasks from the one I was working on.
-But it did make me wonder how much weight I should give the fact that
-Astra and Fable agreed.
-
-**How independent is your second opinion when you ask another AI model?**
+The researchers were looking at very different tasks from mine, and I
+still don’t know whether Astra and Fable were wrong to suggest starting
+again. What I do wonder is how much weight I should give their agreement.
+How independent is that second opinion when I ask another AI model?
 
 ## Was it actually Neon?
 
 By the time Astra and Fable suggested starting again, I’d spent several
-rounds working through the task with each of them. Along the way we’d
-made a few decisions and quite a few assumptions.
+rounds working through the task with each of them. Along the way we’d made
+a few decisions and quite a few assumptions. Looking back, I wonder how
+many of those assumptions came from me.
 
-How many of those assumptions had come from me?
-
-Neon had the benefit of a fresh conversation.
-
-There’s some interesting [research from Microsoft Research](https://www.microsoft.com/en-us/research/publication/llms-get-lost-in-multi-turn-conversation/)
-showing how models can become overly reliant on assumptions they make
-early in a conversation, even as more information becomes available.
+Neon had the benefit of a fresh conversation. A
+[study from Microsoft Research](https://www.microsoft.com/en-us/research/publication/llms-get-lost-in-multi-turn-conversation/)
+found that models can rely too heavily on assumptions they make early in
+a conversation, even as more information becomes available.
 
 Would Astra or Fable have picked up on the pram if I’d opened a new
-conversation?
-
-Possibly.
-
-Would starting from scratch have been quicker?
-
-Perhaps.
-
-I didn’t test either of those scenarios. I was trying to finish a task,
-and I did.
+conversation? For that matter, would starting the task from scratch have
+been quicker? I didn’t test either possibility. I was trying to finish a
+task, and I did.
 
 ## How I’m approaching this going forward
 
-The next time I find myself in a similar situation, I’m going to try
-something slightly different.
-
-I’ll give the same task and the same brief to several models in fresh
-conversations, including the ones I was already working with, without
-telling them what the others have suggested.
-
-And I’ll ask each of them three questions.
+Next time, I’ll open a fresh conversation with each of the models I’ve
+been working with and bring in a few others as well. I’ll give them all
+the same brief, leave out what the others have suggested and ask each of
+them the same three questions.
 
 - What would you keep?
 - What am I overlooking?
 - What would justify starting again?
 
-Then I’ll compare the suggestions against what I’m actually trying to
-achieve.
+Then I’ll compare their suggestions against what I’m trying to achieve. In
+the case of the brunch, I could have had three models tell me the task was
+worth keeping and still been no closer to working out how to improve it.
 
-I still think benchmarks are useful. And I’m certainly not suggesting
-that Neon is a better model than Astra or Fable based on this experience.
-
-But I’m becoming increasingly interested in how different models
-complement each other.
-
-Because if I already have an incredibly capable AI model helping me with
-my work, I’m not sure I need another one that does very similar things
-5% better.
+I still think benchmarks are useful, and I wouldn’t conclude from this
+experience that Neon is a better model than Astra or Fable. What I’m
+increasingly interested in is how well they complement each other. If I
+already have an incredibly capable AI model helping me with my work, I’m
+not sure I need another one that does very similar things 5% better.
 
 **I’d quite like one that remembers to ask about the pram.**
