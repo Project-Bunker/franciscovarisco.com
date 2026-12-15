@@ -60,10 +60,13 @@ thought the task was worth keeping. What I hadn’t thought of was the pram.
 
 ## Are the models becoming too similar?
 
-I’ve noticed that even when I switch between models, I often get
-remarkably similar suggestions. What interests me more is how often they
-seem to make the same assumptions along the way. I started wondering how
-much of that might come down to the way they were trained.
+I often get very similar suggestions when I switch between AI models.
+Never the same answer, but for lack of a better way of putting it, they
+somehow *smell* the same.
+
+Sometimes it’s the way they approach a problem, the assumptions they make
+or even the things they overlook. And I’ve been wondering for a while how
+much of that might have to do with the way these models were trained.
 
 There’s certainly some shared history between OpenAI and Anthropic. Before
 co-founding Anthropic, Dario Amodei was Vice President of Research at
