@@ -105,22 +105,35 @@ from. If two models had picked randomly from those three, you’d expect
 them to agree about 33% of the time. When both models got a question
 wrong, they actually chose the same answer around 60% of the time.
 
-What surprised me was that when larger, more accurate models got a
-question wrong, they were more likely to agree on the wrong answer. That
-held even when the models came from different companies and had different
-architectures.
+Then I came across [*Taught Alike, Graded Alike*](https://arxiv.org/abs/2612.02380),
+a preprint by Liang Yue and Eric A. Vance released in December 2026. I
+was particularly interested to see that the 12 newer models they tested
+included both GPT-6.2 Astra and Claude Fable 5.2.
 
-That got me thinking about those two doctors again. If they both
-overlooked the same thing on a scan, I’d probably walk out of that second
-appointment feeling just as reassured as I would if they’d both got it
-right. How would I know the difference?
+It turns out some of the answers in the benchmark’s own answer key were
+wrong. Even after correcting the known errors in the key, the researchers
+found that when two of those 12 models both got a question wrong, they
+chose the same wrong answer 84% of the time. For the strongest group of
+earlier models in the same study, that figure was 67%.
 
-The researchers were looking at very different tasks from mine, and I
-still don’t know whether Astra and Fable were wrong to suggest starting
-again. What I do wonder is how much weight I should give their agreement.
-How independent is that second opinion when I ask another AI model?
+The researchers were looking at very different tasks from mine. Since
+then, however, I’ve finished assessing the tasks and can confidently say
+that the third opinion added considerable value. Interestingly enough,
+when I went back to Astra and Fable with Neon’s suggestions, both thought
+they were excellent additions.
+
+It’s a bit like going back to your first doctor after seeking a second
+opinion, explaining what the other doctor suggested and hearing them say,
+“That’s actually a very good idea.”
+
+At which point I’d probably be sitting there thinking, *well, why didn’t
+you suggest it in the first place?*
 
 ## Was it actually Neon?
+
+There’s quite a difference between recognising a good idea and coming up
+with it. What I’m less sure about is whether I needed a different model
+to come up with that idea or just a fresh conversation.
 
 By the time Astra and Fable suggested starting again, I’d spent several
 rounds working through the task with each of them. Along the way we’d made
