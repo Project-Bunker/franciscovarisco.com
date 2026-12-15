@@ -38,10 +38,14 @@ rounds of improvements, they reckoned I’d taken this particular task about
 as far as I could. I’d be better off starting from scratch.
 
 Having designed a few of these tasks before, I could still see several
-things worth improving. So I asked Google’s Gemini 4 Neon to have a look
-with a fresh pair of eyes. One of my friends had recently had a baby, and
-Neon suggested checking with the cafés whether they had enough room for a
-pram.
+things worth improving. So I thought I’d try a little experiment. I
+decided to keep my own ideas to myself and ask Google’s Gemini 4 Neon to
+look at the task with a fresh pair of eyes. I was curious to see what it
+would pick up on its own.
+
+Interestingly, one of its suggestions hadn’t even occurred to me. I’d
+mentioned that one of my friends had recently had a baby, and Neon
+suggested checking whether the cafés had enough room for a pram.
 
 It’s a relatively small detail, but it changes what you can learn from the
 task. If I ask an AI to find me a café with enough room for a pram, I’m
