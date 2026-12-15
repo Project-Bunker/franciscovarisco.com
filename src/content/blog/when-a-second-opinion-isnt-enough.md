@@ -1,7 +1,7 @@
 ---
 title: "When a second opinion isn't enough"
 description: 'What planning a brunch in Brisbane taught me about asking AI for a fresh perspective.'
-pubDate: 2026-12-14
+pubDate: 2026-12-15
 image: '/cards/ai-brunch.jpg'
 lifeImage: '/cards/ai-brunch-square.jpg'
 draft: false
