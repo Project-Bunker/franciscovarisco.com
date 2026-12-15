@@ -105,16 +105,17 @@ from. If two models had picked randomly from those three, you’d expect
 them to agree about 33% of the time. When both models got a question
 wrong, they actually chose the same answer around 60% of the time.
 
-Then I came across [*Taught Alike, Graded Alike*](https://arxiv.org/abs/2612.02380),
-a preprint by Liang Yue and Eric A. Vance released in December 2026. I
-was particularly interested to see that the 12 newer models they tested
-included both GPT-6.2 Astra and Claude Fable 5.2.
+Then I came across a paper called
+[*Taught Alike, Graded Alike*](https://arxiv.org/abs/2612.02380),
+released earlier this month by Liang Yue and Eric A. Vance. To my
+surprise, among the 12 newer models they evaluated were the very same
+two I’d been working with on my brunch task. GPT-6.2 Astra and Claude
+Fable 5.2.
 
-It turns out some of the answers in the benchmark’s own answer key were
-wrong. Even after correcting the known errors in the key, the researchers
-found that when two of those 12 models both got a question wrong, they
-chose the same wrong answer 84% of the time. For the strongest group of
-earlier models in the same study, that figure was 67%.
+What I found particularly interesting was that, even after correcting
+known errors in the benchmark’s answer key, when two of those 12 models
+got a question wrong, they selected the same incorrect answer 84% of the
+time. Among the strongest earlier models, that figure was 67%.
 
 The researchers were looking at very different tasks from mine. Since
 then, however, I’ve finished assessing the tasks and can confidently say
