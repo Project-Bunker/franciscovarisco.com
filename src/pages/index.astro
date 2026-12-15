@@ -15,7 +15,7 @@ const lifeFeed = [
   ...posts.map((post) => ({
     title: post.data.title,
     blurb: post.data.description,
-    img: post.data.image,
+    img: post.data.lifeImage ?? post.data.image,
     href: `/blog/${post.id}/`,
     date: post.data.pubDate,
   })),
