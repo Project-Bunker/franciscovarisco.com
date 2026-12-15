@@ -73,24 +73,8 @@ co-founding Anthropic, Dario Amodei was Vice President of Research at
 OpenAI and
 [helped develop GPT-2 and GPT-3](https://openai.com/index/organizational-update/).
 That tells me very little, though, about how much of the same material
-Astra and Fable might have seen during training.
-
-Google’s
-[Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/)
-describes a mix of material from the public web, licensed content,
-synthetic data and data from Google’s own products and operations.
-[Gemini 4 Carbon](https://deepmind.google/models/model-cards/gemini-4-carbon/)
-is based on Argon, and
-[Neon](https://deepmind.google/models/model-cards/gemini-4-neon/) was
-adapted from Carbon.
-
-Of course,
-[OpenAI](https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed)
-and [Anthropic](https://www.anthropic.com/transparency) also use data
-beyond what’s publicly available on the internet. I couldn’t work out how
-much overlap there was from the information the three companies make
-public. I did, however, come across some research on what happens when the
-models get things wrong.
+Astra and Fable might have seen during training. I did, however, come
+across some interesting research on the mistakes different models make.
 
 ## Great models can make the same mistakes
 
@@ -136,13 +120,46 @@ There’s quite a difference between recognising a good idea and coming up
 with it. What I’m less sure about is whether I needed a different model
 to come up with that idea or just a fresh conversation.
 
-By the time Astra and Fable suggested starting again, I’d spent several
-rounds working through the task with each of them. Along the way we’d made
-a few decisions and quite a few assumptions. Looking back, I wonder how
-many of those assumptions came from me.
+One of the reasons I was keen to give Neon a go was the sheer amount of
+information Google has access to through its products and services. I’ve
+often wondered how much of an advantage that might give Google when it
+comes to pre-training its models.
 
-Neon had the benefit of a fresh conversation. A
-[study from Microsoft Research](https://www.microsoft.com/en-us/research/publication/llms-get-lost-in-multi-turn-conversation/)
+While looking into this, I came across a
+[document Google published in October](https://storage.googleapis.com/transparencyreport/report-downloads/pdf-report-ii_Gemini_4_2026-10-13_2026-10-13_en_v1.pdf)
+outlining the training data behind its Gemini 4 family. Among other
+things, it includes more than a billion images, over a million hours of
+video and more than a million hours of audio. Google also says it used
+data from interactions with its own products and services, as well as
+datasets it generates in the course of running its business.
+
+Google adapted [Neon](https://deepmind.google/models/model-cards/gemini-4-neon/)
+from [Carbon](https://deepmind.google/models/model-cards/gemini-4-carbon/),
+which was based on [Argon](https://deepmind.google/models/model-cards/gemini-4-argon/).
+What I couldn’t work out was how much of that data went into pre-training
+or how much of it was unique to Google.
+[OpenAI](https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed)
+and [Anthropic](https://www.anthropic.com/transparency) have access to
+their own private datasets as well.
+
+What I found particularly interesting was how much difference the mix
+itself can make. In a [paper published at NeurIPS in 2023](https://proceedings.neurips.cc/paper_files/paper/2023/hash/dcba6be91359358c2355cd920da3fcbd-Abstract-Conference.html),
+researchers changed the proportions of material from different sources
+in the same pre-training dataset. In one experiment, that improved the
+model’s average accuracy on the tasks they tested by 6.5 percentage points.
+
+Whether any of that had anything to do with Neon remembering the pram,
+I have absolutely no idea. But I do wonder whether we spend so much time
+comparing what these models can do that we forget to ask what they’ve
+been exposed to in the first place.
+
+There’s also a considerably simpler explanation. Neon had the benefit of
+a fresh conversation. By the time Astra and Fable suggested starting
+again, I’d spent several rounds working through the task with each of
+them. Along the way we’d made a few decisions and quite a few assumptions.
+Looking back, I wonder how many of those assumptions came from me.
+
+This [study from Microsoft Research](https://www.microsoft.com/en-us/research/publication/llms-get-lost-in-multi-turn-conversation/)
 found that models can rely too heavily on assumptions they make early in
 a conversation, even as more information becomes available.
 
@@ -153,18 +170,34 @@ task, and I did.
 
 ## How I’m approaching this going forward
 
-Next time, I’ll open a fresh conversation with each of the models I’ve
-been working with and bring in a few others as well. I’ll give them all
-the same brief, leave out what the others have suggested and ask each of
-them the same three questions.
+I’ve been pretty deep into orchestrating work between subagents lately.
+After this experience, I’m keen to mix in more subagents running on
+models from different companies, particularly when I could use a fresh
+perspective on something I’ve been working on for a while.
+
+The funny thing is, I can give a subagent a fresh start a lot more
+easily than I can give myself one. By the time I got to Neon, I’d
+already decided the task was worth keeping. If I’d opened by asking how
+to improve it, I’d have pretty much made that decision for both of us.
+
+That’s where I find it makes such a difference to step back and look at
+the whole picture. How closely does my memory of the brief match what I
+actually wrote? A suggestion the model made early on can easily become
+a requirement in my head. And an assumption I made a dozen messages ago
+can just as easily influence everything the model suggests from then on.
+
+Next time, I’ll give each subagent the original brief and the latest
+version of the work, without the running commentary on how we got there.
+I’ll ask each of them the same three questions.
 
 - What would you keep?
 - What am I overlooking?
 - What would justify starting again?
 
-Then I’ll compare their suggestions against what I’m trying to achieve. In
-the case of the brunch, I could have had three models tell me the task was
-worth keeping and still been no closer to working out how to improve it.
+In the case of the brunch, I could have had three models tell me the task
+was worth keeping and still been no closer to working out how to improve
+it. What made the difference was that one of them thought about what it
+would be like to turn up at that café with a baby.
 
 I still think benchmarks are useful, and I wouldn’t conclude from this
 experience that Neon is a better model than Astra or Fable. What I’m
@@ -172,4 +205,5 @@ increasingly interested in is how well they complement each other. If I
 already have an incredibly capable AI model helping me with my work, I’m
 not sure I need another one that does very similar things 5% better.
 
-**I’d quite like one that remembers to ask about the pram.**
+**I’d quite like one that remembers to ask about the pram.** And I’m not
+even the one with kids.
