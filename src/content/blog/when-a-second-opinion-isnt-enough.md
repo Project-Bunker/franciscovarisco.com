@@ -1,5 +1,5 @@
 ---
-title: 'Two AI models told me to start over. A third helped me finish.'
+title: "When a second opinion isn't enough"
 description: 'What planning a brunch in Brisbane taught me about asking AI for a fresh perspective.'
 pubDate: 2026-12-14
 image: '/cards/ai-brunch.jpg'
@@ -7,24 +7,29 @@ lifeImage: '/cards/ai-brunch-square.jpg'
 draft: false
 ---
 
-One of the most interesting suggestions I’ve received from an AI model
-recently was to check whether a café in Brisbane had enough room for a pram.
+If a doctor recommended surgery, there’s a good chance I’d seek a second
+opinion.
 
-Let me explain.
+And if the second doctor came to the same conclusion, I’d probably feel
+considerably more comfortable going ahead with it.
 
-I’ve been spending quite a bit of time lately experimenting with different
-AI models. I regularly use Claude, GPT, Grok, a few local models and, more
-recently, Google’s Gemini 4 Neon.
+But I’d also expect that second doctor to examine me, look at my results
+and arrive at their own conclusion.
+
+Which got me thinking about something I do almost every day.
+
+I ask AI for a second opinion.
+
+And recently, while working on a task about organising brunch in Brisbane,
+I went looking for a third.
+
+I wasn’t expecting to have a conversation about a baby’s pram.
 
 Part of my work involves a project for an AI lab, and I needed to create a
 sample task to validate whether the project was feasible.
 
-The task itself was fairly relatable. Organise a brunch for a large group
-of friends in Brisbane.
-
-It sounds simple enough. But when you start thinking about everything
-involved in organising something like that in real life, things get
-interesting quite quickly.
+The task was to organise a brunch for a large group of friends. Finding
+a café was part of it.
 
 I’d been working with OpenAI’s Astra and Anthropic’s Claude Fable for
 pretty much the entire process. Both had been incredibly useful.
@@ -38,7 +43,7 @@ I disagreed.
 From my experience designing these types of tasks, I could still see
 several things worth improving.
 
-So I decided to give Neon a go.
+So I decided to give Google’s Gemini 4 Neon a go.
 
 ## The thing about the pram
 
@@ -67,7 +72,12 @@ need without being explicitly told.
 That was one of several suggestions Neon made, and I ended up finishing
 the task working exclusively with it.
 
-Which got me thinking.
+Now, there’s a fairly obvious question here.
+
+Was I just going to keep asking until someone agreed with me?
+
+I already thought the task was worth keeping. What I hadn’t thought of
+was the pram.
 
 ## Are the models becoming too similar?
 
@@ -119,22 +129,25 @@ What I found particularly interesting was that larger, more accurate
 models tended to have more highly correlated errors, even when they came
 from different companies and used different architectures.
 
-The study looked at very different tasks from the one I was working on,
-but it raises an interesting question.
+That made me think about those two doctors again. If they’d both missed
+the same thing on my scan, I’d still walk out of that second appointment
+feeling reassured.
+
+The study looked at very different tasks from the one I was working on.
+But it did make me wonder how much weight I should give the fact that
+Astra and Fable agreed.
 
 **How independent is your second opinion when you ask another AI model?**
 
 ## Was it actually Neon?
 
-There’s another perfectly reasonable explanation for what happened.
+By the time Astra and Fable suggested starting again, I’d spent several
+rounds working through the task with each of them. Along the way we’d
+made a few decisions and quite a few assumptions.
+
+How many of those assumptions had come from me?
 
 Neon had the benefit of a fresh conversation.
-
-Astra and Fable had been through multiple iterations of the same task with
-me. Both had accumulated context, previous decisions and assumptions about
-what we were trying to achieve.
-
-Neon came in without any of that history.
 
 There’s some interesting [research from Microsoft Research](https://www.microsoft.com/en-us/research/publication/llms-get-lost-in-multi-turn-conversation/)
 showing how models can become overly reliant on assumptions they make
