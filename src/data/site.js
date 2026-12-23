@@ -78,6 +78,22 @@ export const work = [
 
 export const sideProjects = [
   {
+    company: 'Worth a Run',
+    logo: '/logos/worth-a-run.svg',
+    href: 'https://wortharun.com',
+    roles: [{ title: 'Founder', period: 'Dec 2026 – present' }],
+    blurb:
+      '10 ways you could be using an AI agent to work for you this month. Handpicked for you or your small business.',
+    showcase: {
+      images: [
+        '/showcase/worth-a-run-1.jpg',
+        '/showcase/worth-a-run-2.jpg',
+        '/showcase/worth-a-run-3.jpg',
+        '/showcase/worth-a-run-4.jpg',
+      ],
+    },
+  },
+  {
     company: 'Paradise Bunker',
     logo: '/logos/paradise-bunker.png',
     roles: [{ title: 'Founder', period: 'Mar 2026 – present' }],

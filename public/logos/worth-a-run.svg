@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-label="Worth a Run">
+  <title>Worth a Run</title>
+  <rect width="1000" height="1000" fill="#FFF8EB"/>
+  <g transform="translate(151 212) scale(5.5)">
+    <path transform="rotate(3.5 64 52)" fill="#FF481B" fill-rule="evenodd" d="M15 40C23 20 48 5 72 4C91 3 103 9 110 17Z M12 52L115 27C122 54 96 85 61 89L30 103Q24 105 27 98L34 84C19 79 10 66 12 52Z M96 38a9 9 0 1 0 .01 0Z"/>
+  </g>
+</svg>
