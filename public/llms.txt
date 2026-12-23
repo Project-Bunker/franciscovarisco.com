@@ -11,6 +11,7 @@ Francisco (also known as Xico) writes about AI systems, agents, and the infrastr
 
 ## Writing
 
+- [I built Worth a Run in a day](https://franciscovarisco.com/blog/worth-a-run-in-a-day/): how Francisco used AI to start a monthly publication and why he’s optimistic about what creators can build
 - [When a second opinion isn't enough](https://franciscovarisco.com/blog/when-a-second-opinion-isnt-enough/): what planning a brunch in Brisbane taught him about asking AI for a fresh perspective
 - [Humans came second](https://franciscovarisco.com/blog/humans-came-second/): what running a first voice eval taught him about synthetic speech, human judgement, and the data models still need
 - [Build the factory first](https://franciscovarisco.com/blog/build-the-factory-first/): what a coding lab at home actually gives you, and what it costs to set one up

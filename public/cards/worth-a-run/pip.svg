@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="117" viewBox="-7 -7 141 117" role="img" aria-label="Worth a Run / Pip"><title>Worth a Run / Pip</title><g transform="rotate(-8 64 57)" fill="none" stroke="#FF481B" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="10">
+<path d="M62 29L56 11"/>
+<path d="M18 63C18 37 30 29 62 29S108 35 108 63C108 90 96 97 63 97S18 89 18 63Z"/>
+<path fill="#FF481B" d="M18 51C2 49 2 76 17 76ZM108 51C124 49 124 76 109 76Z"/>
+<path d="M43 56V64M83 56V64"/>
+</g>
+<circle fill="#FF481B" stroke="none" cx="55" cy="10" r="9"/>
+<path d="M55 73Q63 82 71 73" stroke-width="7"/>
+</g></svg>

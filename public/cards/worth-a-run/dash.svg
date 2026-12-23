@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="117" viewBox="-7 -7 141 117" role="img" aria-label="Worth a Run / Dash"><title>Worth a Run / Dash</title><g fill="#FF481B">
+<g transform="translate(48 2) skewX(-12)">
+<path d="M31 19L24 7H33L41 19Z"/>
+<circle cx="28" cy="7" r="7"/>
+<path fill-rule="evenodd" d="M7 40Q7 16 32 16H58Q80 16 80 39V42Q80 66 56 66H30Q7 66 7 44Z M36 35Q31 35 31 41V46Q31 52 36 52Q41 52 41 46V41Q41 35 36 35Z M60 35Q55 35 55 41V46Q55 52 60 52Q65 52 65 46V41Q65 35 60 35Z"/>
+<rect x="-1" y="31" width="17" height="20" rx="6"/>
+</g>
+<path d="M55 58L78 62L45 96Q39 101 33 96L13 79C7 74 12 67 19 70L36 77Z"/>
+<path d="M86 65L100 85L114 81C121 79 125 87 118 92L99 103Q94 106 89 102L70 82Z"/>
+<path d="M8 25Q7 21 14 21H43L37 30H14Q8 30 8 25ZM0 47Q0 42 7 42H30L29 51H7Q0 51 0 47Z"/>
+</g></svg>
